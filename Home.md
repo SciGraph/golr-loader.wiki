@@ -1,11 +1,11 @@
 
 ## Golr Pairs
 
-|               | disease | phenotype | gene | genotype | feature | model | drug  |
+| ↓from    to→  | disease | phenotype | gene | genotype | feature | model | drug  |
 |---------------|---------|-----------|------|----------|---------|-------|-------|
-| **disease**   |         |           |      |          |         |       |       |
+| **disease**   |         |           |      |          |         | done  |       |
 | **phenotype** |         |           |      |          |         |       |       |
-| **gene**      |         |           |      |          |         |       |       |
+| **gene**      |         |           | done |          |         |       |       |
 | **genotype**  |         |           |      |          |         |       |       |
 | **feature**   |         |           |      |          |         |       |       |
 | **model**     |         |           |      |          |         |       |       |
