@@ -1,15 +1,15 @@
 
 ## Golr Pairs
 
-| ↓from    to→  | disease | phenotype | gene | genotype | feature | model | drug* |
+| ↓from    to→  | disease | phenotype | gene | genotype | variant | model | drug* |
 |---------------|---------|-----------|------|----------|---------|-------|-------|
-| **disease**   |         | done      |      |          |         | done  |       |
-| **phenotype** |         |           |      |          |         |       |       |
+| **disease**   | later   | done      |      |          |         | done  |       |
+| **phenotype** |         | later     |      |          |         |       |       |
 | **gene**      |         | done      | done |          |         |       |       |
-| **genotype**  |         | done      |      |          |         |       |       |
-| **feature**   |         |           |      |          |         |       |       |
-| **model**     |         |           |      |          |         |       |       |
-| **drug***     |         |           |      |          |         |       |       | 
+| **genotype**  |         | done      |      | later    |         |       |       |
+| **variant**   |         |           |      |          | later   |       |       |
+| **model**     |         |           |      |          |         | later |       |
+| **drug***     |         |           |      |          |         |       | later | 
 
 ## TODO:
 
