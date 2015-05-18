@@ -3,10 +3,10 @@
 
 | ↓from    to→  | disease | phenotype | gene | genotype | feature | model | drug  |
 |---------------|---------|-----------|------|----------|---------|-------|-------|
-| **disease**   |         |           |      |          |         | done  |       |
+| **disease**   |         | done      |      |          |         | done  |       |
 | **phenotype** |         |           |      |          |         |       |       |
-| **gene**      |         |           | done |          |         |       |       |
-| **genotype**  |         |           |      |          |         |       |       |
+| **gene**      |         | done      | done |          |         |       |       |
+| **genotype**  |         | done      |      |          |         |       |       |
 | **feature**   |         |           |      |          |         |       |       |
 | **model**     |         |           |      |          |         |       |       |
 | **drug**      |         |           |      |          |         |       |       | 
