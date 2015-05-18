@@ -1,7 +1,7 @@
 
 ## Golr Pairs
 
-| ↓from    to→  | disease | phenotype | gene | genotype | feature | model | drug  |
+| ↓from    to→  | disease | phenotype | gene | genotype | feature | model | drug* |
 |---------------|---------|-----------|------|----------|---------|-------|-------|
 | **disease**   |         | done      |      |          |         | done  |       |
 | **phenotype** |         |           |      |          |         |       |       |
@@ -9,4 +9,17 @@
 | **genotype**  |         | done      |      |          |         |       |       |
 | **feature**   |         |           |      |          |         |       |       |
 | **model**     |         |           |      |          |         |       |       |
-| **drug**      |         |           |      |          |         |       |       | 
+| **drug***     |         |           |      |          |         |       |       | 
+
+## TODO:
+
+* gene-pathway
+
+-------------
+
+* genotype
+  - gene*
+  - features/var*
+  - genetic background*
+  - extr genotype
+  - intrinsic genotype
