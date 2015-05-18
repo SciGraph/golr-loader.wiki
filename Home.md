@@ -8,7 +8,7 @@
 | **gene**      |         | done      | done | X        | X       | X     | X     |
 | **genotype**  |         | done      |      | later    | X       | X     | X     |
 | **variant**   |         |           |      |          | later   | X     | X     |
-| **model**     | done    |           |      |          |         | later | X     |
+| **model**     | done    |           |      | test     | test    | later | X     |
 | **drug***     |         |           |      |          |         |       | later | 
 
 ## TODO:
