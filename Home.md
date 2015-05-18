@@ -3,12 +3,12 @@
 
 | ↓from    to→  | disease | phenotype | gene | genotype | variant | model | drug* |
 |---------------|---------|-----------|------|----------|---------|-------|-------|
-| **disease**   | later   | done      |      |          |         | done  |       |
-| **phenotype** |         | later     |      |          |         |       |       |
+| **disease**   | later   |           |      |          |         |       |       |
+| **phenotype** | done    | later     |      |          |         |       |       |
 | **gene**      |         | done      | done |          |         |       |       |
 | **genotype**  |         | done      |      | later    |         |       |       |
 | **variant**   |         |           |      |          | later   |       |       |
-| **model**     |         |           |      |          |         | later |       |
+| **model**     | done    |           |      |          |         | later |       |
 | **drug***     |         |           |      |          |         |       | later | 
 
 ## TODO:
